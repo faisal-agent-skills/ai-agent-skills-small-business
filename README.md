@@ -20,7 +20,7 @@ Practical, copy-ready **AI agent skills** for freelancers, agencies, shops and s
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/akramfaisal969-gif/ai-agent-skills-small-business.git
+   git clone https://github.com/faisal-agent-skills/ai-agent-skills-small-business.git
    ```
 
 2. Copy the `skills/` folder into your agent's skills directory, or paste any `SKILL.md` file into your AI assistant as instructions.
